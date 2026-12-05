@@ -1,0 +1,104 @@
+{
+ "kind": "wall_s",
+ "budgets": [
+  251.31844885774984,
+  502.6368977154997,
+  753.9553465732495,
+  1005.2737954309994
+ ],
+ "totals": {
+  "pbA_gd_conv_s0": 1087.4377374669996,
+  "ctrl_pbA_gd_conv_s0": 1005.2737954309994
+ },
+ "selection": "min validation loss among checkpoints within budget; test/BLEU measured only on the selected checkpoint",
+ "rows": [
+  {
+   "budget": 251.31844885774984,
+   "run": "pbA_gd_conv_s0",
+   "selected": "r0046.pt",
+   "selected_round": 46,
+   "selected_budget": 212.0691983910001,
+   "val_loss": 1.3039047579339937,
+   "val_rebuilt": 1.3039047579339937,
+   "test_loss": 1.3319176606819108,
+   "bleu": 61.22728000607882
+  },
+  {
+   "budget": 251.31844885774984,
+   "run": "ctrl_pbA_gd_conv_s0",
+   "selected": "r0056.pt",
+   "selected_round": 56,
+   "selected_budget": 250.19323297899928,
+   "val_loss": 1.2999221985104623,
+   "val_rebuilt": 1.2999221985104623,
+   "test_loss": 1.329970051925908,
+   "bleu": 60.06082037948265
+  },
+  {
+   "budget": 502.6368977154997,
+   "run": "pbA_gd_conv_s0",
+   "selected": "r0103.pt",
+   "selected_round": 103,
+   "selected_budget": 468.1593130169998,
+   "val_loss": 1.2694087023188272,
+   "val_rebuilt": 1.2694087023188272,
+   "test_loss": 1.2987682550979103,
+   "bleu": 61.33532478665408
+  },
+  {
+   "budget": 502.6368977154997,
+   "run": "ctrl_pbA_gd_conv_s0",
+   "selected": "r0103.pt",
+   "selected_round": 103,
+   "selected_budget": 461.75543989699804,
+   "val_loss": 1.2694087023188272,
+   "val_rebuilt": 1.2694087023188272,
+   "test_loss": 1.2987682550979103,
+   "bleu": 61.33532478665408
+  },
+  {
+   "budget": 753.9553465732495,
+   "run": "pbA_gd_conv_s0",
+   "selected": "r0157.pt",
+   "selected_round": 157,
+   "selected_budget": 744.9420538289992,
+   "val_loss": 1.239518621049221,
+   "val_rebuilt": 1.239518621049221,
+   "test_loss": 1.27122004714621,
+   "bleu": 62.206982265019434
+  },
+  {
+   "budget": 753.9553465732495,
+   "run": "ctrl_pbA_gd_conv_s0",
+   "selected": "r0166.pt",
+   "selected_round": 166,
+   "selected_budget": 746.6274991499977,
+   "val_loss": 1.234546520259833,
+   "val_rebuilt": 1.234546520259833,
+   "test_loss": 1.2672967454806565,
+   "bleu": 63.08797404734842
+  },
+  {
+   "budget": 1005.2737954309994,
+   "run": "pbA_gd_conv_s0",
+   "selected": "r0207.pt",
+   "selected_round": 207,
+   "selected_budget": 999.4443204239997,
+   "val_loss": 1.2228116940270692,
+   "val_rebuilt": 1.2228116940270692,
+   "test_loss": 1.2539914762008755,
+   "bleu": 62.20055809458703
+  },
+  {
+   "budget": 1005.2737954309994,
+   "run": "ctrl_pbA_gd_conv_s0",
+   "selected": "r0214.pt",
+   "selected_round": 214,
+   "selected_budget": 960.7021414339995,
+   "val_loss": 1.2184328274289482,
+   "val_rebuilt": 1.2184328274289482,
+   "test_loss": 1.249852539566704,
+   "bleu": 61.95247155266672
+  }
+ ]
+}

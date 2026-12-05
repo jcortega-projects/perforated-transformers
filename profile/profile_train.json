@@ -1,0 +1,216 @@
+{
+ "lora": {
+  "ms_per_step": 30.716702000000048,
+  "tokens_per_s": 15424.019154139636,
+  "param_change_warmup": {
+   "lora": 0.0020284971687942743
+  },
+  "peak_gib": 1.5063657760620117,
+  "trainable_params": 294912,
+  "kernels_per_step": 851.6,
+  "syncs_per_step": 4.4,
+  "d2h_copies_per_step": 56.0,
+  "item_calls_per_step": 52.0,
+  "cpu_ms_per_step": 39.61582920000005,
+  "gpu_ms_per_step": 27.05395899999997,
+  "top_cpu_ops": [
+   [
+    "cudaLaunchKernel",
+    7.17
+   ],
+   [
+    "aten::mm",
+    3.622
+   ],
+   [
+    "aten::mul",
+    2.274
+   ],
+   [
+    "aten::empty",
+    1.737
+   ],
+   [
+    "aten::addmm",
+    1.669
+   ],
+   [
+    "autograd::engine::evaluate_function: ViewBackward0",
+    1.113
+   ],
+   [
+    "Activity Buffer Request",
+    1.046
+   ],
+   [
+    "aten::add",
+    1.016
+   ]
+  ]
+ },
+ "checkpoint": {
+  "full_ms": 501.4514879999972,
+  "full_mb": 475.87690830230713,
+  "adapter_ms": 4.30139499999882,
+  "adapter_mb": 1.132594108581543
+ },
+ "pb_n": {
+  "ms_per_step": 44.51952520000005,
+  "tokens_per_s": 10641.95985630142,
+  "param_change_warmup": {
+   "lora": 0.002028515562415123,
+   "dendrite": 0.0
+  },
+  "peak_gib": 1.9695444107055664,
+  "trainable_params": 294912,
+  "kernels_per_step": 970.6,
+  "syncs_per_step": 64.4,
+  "d2h_copies_per_step": 176.0,
+  "item_calls_per_step": 112.0,
+  "cpu_ms_per_step": 42.34575579999994,
+  "gpu_ms_per_step": 27.172550399999853,
+  "top_cpu_ops": [
+   [
+    "cudaLaunchKernel",
+    6.825
+   ],
+   [
+    "cudaStreamSynchronize",
+    5.0
+   ],
+   [
+    "aten::mm",
+    3.486
+   ],
+   [
+    "aten::mul",
+    2.1
+   ],
+   [
+    "aten::addmm",
+    1.624
+   ],
+   [
+    "autograd::engine::evaluate_function: UnsafeViewBackward0",
+    1.48
+   ],
+   [
+    "aten::empty",
+    1.464
+   ],
+   [
+    "aten::view",
+    0.995
+   ]
+  ]
+ },
+ "report_call": {
+  "ms": 2459.4845009999985,
+  "cprofile_top": "         1231085 function calls (1021556 primitive calls) in 2.459 seconds\n\n   Ordered by: cumulative time\n   List reduced from 369 to 12 due to restriction <12>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.253    0.253    2.459    2.459 /root/pblora/pb_setup.py:119(report)\n        3    0.000    0.000    1.346    0.449 /usr/local/lib/python3.12/site-packages/safetensors/torch.py:288(save_file)\n        3    0.510    0.170    1.019    0.340 /usr/local/lib/python3.12/site-packages/safetensors/torch.py:566(_flatten_as_ptr)\n  74900/4    0.149    0.000    0.586    0.147 /usr/local/lib/python3.12/copy.py:118(deepcopy)\n  19240/4    0.027    0.000    0.586    0.147 /usr/local/lib/python3.12/copy.py:247(_reconstruct)\n   6940/4    0.038    0.000    0.586    0.146 /usr/local/lib/python3.12/copy.py:217(_deepcopy_dict)\n      777    0.007    0.000    0.497    0.001 /usr/local/lib/python3.12/site-packages/safetensors/torch.py:476(_to_ndarray)\n      741    0.463    0.001    0.463    0.001 {method 'to' of 'torch._C.TensorBase' objects}\n        2    0.327    0.163    0.327    0.163 {built-in method safetensors._safetensors_rust.serialize_file}\n       48    0.000    0.000    0.114    0.002 /usr/local/lib/python3.12/site-packages/transformers/modeling_utils.py:3300(is_activation_checkpointing)\n       52    0.003    0.000    0.114    0.002 {built-in method builtins.any}\n    16392    0.007    0.000    0.111    0.000 /usr/local/lib/python3.12/site-packages/transformers/modeling_utils.py:3305(<genexpr>)\n\n\n"
+ },
+ "pb_p_mode": "p",
+ "pb_p_integrated": 0,
+ "pb_p": {
+  "ms_per_step": 86.30412672500007,
+  "tokens_per_s": 5489.598446545194,
+  "param_change_warmup": {
+   "lora": 0.0,
+   "dendrite": 0.0,
+   "candidate": 0.002012533601373434
+  },
+  "peak_gib": 2.0015077590942383,
+  "trainable_params": 368640,
+  "kernels_per_step": 2494.6,
+  "syncs_per_step": 196.4,
+  "d2h_copies_per_step": 416.0,
+  "item_calls_per_step": 220.0,
+  "cpu_ms_per_step": 80.41721739999979,
+  "gpu_ms_per_step": 31.642376200000324,
+  "top_cpu_ops": [
+   [
+    "cudaLaunchKernel",
+    16.472
+   ],
+   [
+    "cudaStreamSynchronize",
+    6.22
+   ],
+   [
+    "aten::mul",
+    5.445
+   ],
+   [
+    "aten::mm",
+    4.606
+   ],
+   [
+    "aten::sum",
+    3.363
+   ],
+   [
+    "aten::add",
+    2.886
+   ],
+   [
+    "cudaMemcpyAsync",
+    2.306
+   ],
+   [
+    "aten::eq",
+    2.11
+   ]
+  ]
+ },
+ "pb_n_dend_mode": "n",
+ "pb_n_dend_integrated": 0,
+ "pb_n_dend": {
+  "ms_per_step": 52.51588502499995,
+  "tokens_per_s": 9021.556044889303,
+  "param_change_warmup": {
+   "lora": 0.0020014047622680664,
+   "dendrite": 0.0019453222630545497
+  },
+  "peak_gib": 1.9985694885253906,
+  "trainable_params": 368736,
+  "kernels_per_step": 1282.6,
+  "syncs_per_step": 136.4,
+  "d2h_copies_per_step": 368.0,
+  "item_calls_per_step": 232.0,
+  "cpu_ms_per_step": 53.40379180000025,
+  "gpu_ms_per_step": 28.50903420000039,
+  "top_cpu_ops": [
+   [
+    "cudaLaunchKernel",
+    8.202
+   ],
+   [
+    "cudaStreamSynchronize",
+    5.778
+   ],
+   [
+    "aten::mm",
+    4.697
+   ],
+   [
+    "aten::mul",
+    2.619
+   ],
+   [
+    "aten::eq",
+    1.835
+   ],
+   [
+    "autograd::engine::evaluate_function: AddBackward0",
+    1.699
+   ],
+   [
+    "aten::addmm",
+    1.674
+   ],
+   [
+    "aten::empty",
+    1.593
+   ]
+  ]
+ }
+}

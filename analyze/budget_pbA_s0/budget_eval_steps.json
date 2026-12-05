@@ -1,0 +1,194 @@
+{
+ "kind": "steps",
+ "budgets": [
+  7375.0,
+  14750.0,
+  22125.0,
+  29500.0
+ ],
+ "totals": {
+  "pbA_r8_conv_s0": 29500,
+  "ctrl_pbA_r8_conv_s0": 29500,
+  "lora_r10_conv_s0": 29500,
+  "nlora_A_conv_s0": 29500
+ },
+ "selection": "min validation loss among checkpoints within budget; test/BLEU measured only on the selected checkpoint",
+ "rows": [
+  {
+   "budget": 7375.0,
+   "run": "pbA_r8_conv_s0",
+   "selected": "r0073.pt",
+   "selected_round": 73,
+   "selected_budget": 7300,
+   "val_loss": 1.2894859371016933,
+   "val_rebuilt": 1.2894859371016933,
+   "test_loss": 1.3236533201704315,
+   "bleu": 61.41013804333352
+  },
+  {
+   "budget": 7375.0,
+   "run": "ctrl_pbA_r8_conv_s0",
+   "selected": "r0073.pt",
+   "selected_round": 73,
+   "selected_budget": 7300,
+   "val_loss": 1.2894859371016933,
+   "val_rebuilt": 1.2894859371016933,
+   "test_loss": 1.3236533201704315,
+   "bleu": 61.41013804333352
+  },
+  {
+   "budget": 7375.0,
+   "run": "lora_r10_conv_s0",
+   "selected": "r0073.pt",
+   "selected_round": 73,
+   "selected_budget": 7300,
+   "val_loss": 1.277773207657323,
+   "val_rebuilt": 1.277773207657323,
+   "test_loss": 1.31356887280302,
+   "bleu": 61.08160142929381
+  },
+  {
+   "budget": 7375.0,
+   "run": "nlora_A_conv_s0",
+   "selected": "r0073.pt",
+   "selected_round": 73,
+   "selected_budget": 7300,
+   "val_loss": 1.2784361949540843,
+   "val_rebuilt": 1.2784361949540843,
+   "test_loss": 1.313554504528855,
+   "bleu": 61.22959755419366
+  },
+  {
+   "budget": 14750.0,
+   "run": "pbA_r8_conv_s0",
+   "selected": "r0103.pt",
+   "selected_round": 103,
+   "selected_budget": 10300,
+   "val_loss": 1.2694087023188272,
+   "val_rebuilt": 1.2694087023188272,
+   "test_loss": 1.2987682550979103,
+   "bleu": 61.33532478665408
+  },
+  {
+   "budget": 14750.0,
+   "run": "ctrl_pbA_r8_conv_s0",
+   "selected": "r0142.pt",
+   "selected_round": 142,
+   "selected_budget": 14200,
+   "val_loss": 1.2453323178579196,
+   "val_rebuilt": 1.2453323178579196,
+   "test_loss": 1.2757246442368257,
+   "bleu": 62.30301798705928
+  },
+  {
+   "budget": 14750.0,
+   "run": "lora_r10_conv_s0",
+   "selected": "r0142.pt",
+   "selected_round": 142,
+   "selected_budget": 14200,
+   "val_loss": 1.2370690088613978,
+   "val_rebuilt": 1.2370690088613978,
+   "test_loss": 1.2685279601489792,
+   "bleu": 62.62488518955126
+  },
+  {
+   "budget": 14750.0,
+   "run": "nlora_A_conv_s0",
+   "selected": "r0142.pt",
+   "selected_round": 142,
+   "selected_budget": 14200,
+   "val_loss": 1.236225019329073,
+   "val_rebuilt": 1.236225019329073,
+   "test_loss": 1.2673191834247608,
+   "bleu": 62.20112219247482
+  },
+  {
+   "budget": 22125.0,
+   "run": "pbA_r8_conv_s0",
+   "selected": "r0214.pt",
+   "selected_round": 214,
+   "selected_budget": 21400,
+   "val_loss": 1.2365988859453572,
+   "val_rebuilt": 1.2365988859453572,
+   "test_loss": 1.2684658051585558,
+   "bleu": 62.44386847317287
+  },
+  {
+   "budget": 22125.0,
+   "run": "ctrl_pbA_r8_conv_s0",
+   "selected": "r0214.pt",
+   "selected_round": 214,
+   "selected_budget": 21400,
+   "val_loss": 1.2118366156009823,
+   "val_rebuilt": 1.2118366156009823,
+   "test_loss": 1.2422231633871184,
+   "bleu": 62.26734001705828
+  },
+  {
+   "budget": 22125.0,
+   "run": "lora_r10_conv_s0",
+   "selected": "r0214.pt",
+   "selected_round": 214,
+   "selected_budget": 21400,
+   "val_loss": 1.2044490394261032,
+   "val_rebuilt": 1.2044490394261032,
+   "test_loss": 1.2345311934799348,
+   "bleu": 63.469807982771336
+  },
+  {
+   "budget": 22125.0,
+   "run": "nlora_A_conv_s0",
+   "selected": "r0214.pt",
+   "selected_round": 214,
+   "selected_budget": 21400,
+   "val_loss": 1.2059912847292118,
+   "val_rebuilt": 1.2059912847292118,
+   "test_loss": 1.235479369506057,
+   "bleu": 62.082969215229134
+  },
+  {
+   "budget": 29500.0,
+   "run": "pbA_r8_conv_s0",
+   "selected": "r0285.pt",
+   "selected_round": 285,
+   "selected_budget": 28500,
+   "val_loss": 1.2117661489500273,
+   "val_rebuilt": 1.2117661489500273,
+   "test_loss": 1.239238622019898,
+   "bleu": 62.38530222565266
+  },
+  {
+   "budget": 29500.0,
+   "run": "ctrl_pbA_r8_conv_s0",
+   "selected": "r0285.pt",
+   "selected_round": 285,
+   "selected_budget": 28500,
+   "val_loss": 1.194742723668793,
+   "val_rebuilt": 1.194742723668793,
+   "test_loss": 1.2197023903771804,
+   "bleu": 62.207293057703495
+  },
+  {
+   "budget": 29500.0,
+   "run": "lora_r10_conv_s0",
+   "selected": "r0285.pt",
+   "selected_round": 285,
+   "selected_budget": 28500,
+   "val_loss": 1.1878131919297914,
+   "val_rebuilt": 1.1878131919297914,
+   "test_loss": 1.210528333902114,
+   "bleu": 63.56861012992456
+  },
+  {
+   "budget": 29500.0,
+   "run": "nlora_A_conv_s0",
+   "selected": "r0285.pt",
+   "selected_round": 285,
+   "selected_budget": 28500,
+   "val_loss": 1.1896761145124861,
+   "val_rebuilt": 1.1896761145124861,
+   "test_loss": 1.2144631874869722,
+   "bleu": 62.829957053534265
+  }
+ ]
+}

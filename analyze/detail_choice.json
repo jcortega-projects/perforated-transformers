@@ -1,0 +1,21 @@
+{
+ "representative_seed": 0,
+ "rule": "lowest seed with >= 1 active dendrite module",
+ "counts": {
+  "0": {
+   "structural": 12,
+   "active": 12,
+   "useful": 0
+  },
+  "1": {
+   "structural": 12,
+   "active": 12,
+   "useful": 0
+  },
+  "2": {
+   "structural": 12,
+   "active": 12,
+   "useful": 0
+  }
+ }
+}

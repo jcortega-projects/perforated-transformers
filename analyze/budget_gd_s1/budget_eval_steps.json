@@ -1,0 +1,104 @@
+{
+ "kind": "steps",
+ "budgets": [
+  6275.0,
+  12550.0,
+  18825.0,
+  25100.0
+ ],
+ "totals": {
+  "pbA_gd_conv_s1": 25100,
+  "ctrl_pbA_gd_conv_s1": 25100
+ },
+ "selection": "min validation loss among checkpoints within budget; test/BLEU measured only on the selected checkpoint",
+ "rows": [
+  {
+   "budget": 6275.0,
+   "run": "pbA_gd_conv_s1",
+   "selected": "r0060.pt",
+   "selected_round": 60,
+   "selected_budget": 6000,
+   "val_loss": 1.2956868006673763,
+   "val_rebuilt": 1.2956868006673763,
+   "test_loss": 1.3218113977045687,
+   "bleu": 60.849998998257284
+  },
+  {
+   "budget": 6275.0,
+   "run": "ctrl_pbA_gd_conv_s1",
+   "selected": "r0060.pt",
+   "selected_round": 60,
+   "selected_budget": 6000,
+   "val_loss": 1.2956868006673763,
+   "val_rebuilt": 1.2956868006673763,
+   "test_loss": 1.3218113977045687,
+   "bleu": 60.849998998257284
+  },
+  {
+   "budget": 12550.0,
+   "run": "pbA_gd_conv_s1",
+   "selected": "r0124.pt",
+   "selected_round": 124,
+   "selected_budget": 12400,
+   "val_loss": 1.2647051719617726,
+   "val_rebuilt": 1.2647051719617726,
+   "test_loss": 1.290181735773834,
+   "bleu": 62.45106583551845
+  },
+  {
+   "budget": 12550.0,
+   "run": "ctrl_pbA_gd_conv_s1",
+   "selected": "r0124.pt",
+   "selected_round": 124,
+   "selected_budget": 12400,
+   "val_loss": 1.2647051719617726,
+   "val_rebuilt": 1.2647051719617726,
+   "test_loss": 1.290181735773834,
+   "bleu": 62.45106583551845
+  },
+  {
+   "budget": 18825.0,
+   "run": "pbA_gd_conv_s1",
+   "selected": "r0186.pt",
+   "selected_round": 186,
+   "selected_budget": 18600,
+   "val_loss": 1.2413049734490473,
+   "val_rebuilt": 1.2413049734490473,
+   "test_loss": 1.2688618060283914,
+   "bleu": 61.570470989979405
+  },
+  {
+   "budget": 18825.0,
+   "run": "ctrl_pbA_gd_conv_s1",
+   "selected": "r0186.pt",
+   "selected_round": 186,
+   "selected_budget": 18600,
+   "val_loss": 1.241314070796826,
+   "val_rebuilt": 1.241314070796826,
+   "test_loss": 1.2688689190891256,
+   "bleu": 61.62035825343968
+  },
+  {
+   "budget": 25100.0,
+   "run": "pbA_gd_conv_s1",
+   "selected": "r0241.pt",
+   "selected_round": 241,
+   "selected_budget": 24100,
+   "val_loss": 1.2176552787961614,
+   "val_rebuilt": 1.2176552787961614,
+   "test_loss": 1.2446179119385183,
+   "bleu": 63.82112802987633
+  },
+  {
+   "budget": 25100.0,
+   "run": "ctrl_pbA_gd_conv_s1",
+   "selected": "r0241.pt",
+   "selected_round": 241,
+   "selected_budget": 24100,
+   "val_loss": 1.2176930803486385,
+   "val_rebuilt": 1.2176930803486385,
+   "test_loss": 1.244645054547603,
+   "bleu": 63.82112802987633
+  }
+ ]
+}
