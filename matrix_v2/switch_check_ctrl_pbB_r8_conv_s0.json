@@ -1,0 +1,13 @@
+{
+ "pb": "pbB_r8_conv_s0",
+ "ctrl": "ctrl_pbB_r8_conv_s0",
+ "status": "ok",
+ "error": null,
+ "pb_round": 113,
+ "ctrl_round": 113,
+ "max_abs_diff": 0.0,
+ "max_abs_weight": 0.26589614152908325,
+ "pb_val_at_switch": 1.2694087023188272,
+ "ctrl_rollback_val": 1.2694087023188272,
+ "tol": 1e-05
+}
